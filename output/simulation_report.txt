@@ -1,0 +1,52 @@
+=== Economic Simulation Report ===
+
+Simulation Parameters:
+- Countries: 2
+- Industries per country: [4, 4]
+- Simulation periods: 30
+
+Final Economic State:
+
+Country 1:
+  GDP (Household Income): 546.9065
+  Utility Level: 0.2512
+  Total Export: 0.0358
+  Industry Output:
+    Industry 1: 28.1353
+    Industry 2: 6.5617
+    Industry 3: 0.1713
+    Industry 4: 0.3039
+
+Country 2:
+  GDP (Household Income): 565.6729
+  Utility Level: 0.4023
+  Total Export: 0.0684
+  Industry Output:
+    Industry 1: 23.1427
+    Industry 2: 8.7775
+    Industry 3: 0.3698
+    Industry 4: 0.7507
+
+=== Shock Impact Analysis ===
+
+Country 1 Changes:
+  GDP Change: +874.77%
+  Utility Change: +78.77%
+  Export Change: -32.39%
+  Industry Output Changes:
+    Industry 1: +10.51%
+    Industry 2: +12.78%
+    Industry 3: +17.56%
+    Industry 4: +24.75%
+
+Country 2 Changes:
+  GDP Change: +7084.18%
+  Utility Change: +491.36%
+  Export Change: +90.37%
+  Industry Output Changes:
+    Industry 1: +62.04%
+    Industry 2: +94.54%
+    Industry 3: +196.26%
+    Industry 4: +182.89%
+
+Report generated successfully.
